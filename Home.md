@@ -2,7 +2,9 @@
 <?php
 $a = 500; 
 if ($_POST) {
+
     require_once('stripe/init.php');
+
     \Stripe\Stripe::setApiKey("key past here");
     $receiver = \Stripe\BitcoinReceiver::create(array(
                 "amount" => 2000, // amount in cents
